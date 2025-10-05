@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <h2>Job Application</h2>
+        <label for="name">Name:</label><br/>
+        <input type="text" id="name"> <br/>
+        <label for="email">Email id:</label><br/>
+        <input type="text" id="email"><br/>
+        <label for="phone">Phone No.:</label><br/>
+        <input type="text" id="phone"><br/>
+        <label for="file1">Resume</label><br/><br/>
+        <input type="file" id="file"> <br/><br/>
+        <label for="exp">Experience</label>
+        <input type="number" id="exp" min="0" max="50"><br/>
+        <fieldset><legend>Skills</legend>
+        <label for="checkbox1">Html</label>  
+        <input type="checkbox" id="checkbox1"> 
+        <label for="checkbox2">Javascript</label>  
+        <input type="checkbox" id="checkbox2"> 
+        <label for="checkbox3">Python</label>  
+        <input type="checkbox" id="checkbox3">
+        <label for="checkbox4">Java</label>  
+        <input type="checkbox" id="checkbox4"> </fieldset>
+        <label for="educationtype">Highest Education</label>
+        <select name="EducationType" id="educationtype">
+         <option values="10th">10th</option>
+         <option values="12th">12th</option>
+         <option values="graduation">graduation</option>
+         <option values="None">None</option>
+        </select>
+        <fieldset>
+         <legend>Availability:</legend>
+         <label for="radio1">Full Time</label>
+         <input type="radio" name="radio" id="radio1"><br/>
+         <label for="radio2">Part Time</label>
+         <input type="radio" name="radio" id="radio2">
+        </fieldset>
+       
+    </form>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{background-color: rgb(73, 73, 219);
+        padding: 2px;
+        margin:2px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        height: 500px;
+    }
+        .box{ 
+        border:2px solid red;
+         margin: 2px;
+         padding: 2px;
+        width:300px;
+    height:300px;}
+        #box1{background-color:rgb(35, 163, 163); }
+        #box2{background-color:rgb(228, 228, 25)}
+        #box3{background-color:rgb(234, 144, 34)}
+        #box4{background-color:rgb(232, 35, 130);}
+    @media(min-width: 640px){
+        .container{flex-direction: row;}
+    }
+    @media(max-width: 640px){
+        .container{flex-direction: column;}
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box" id="box1">box1</div>
+        <div class="box" id="box2">box2</div>
+        <div class="box" id="box3">box3</div>
+        <div class="box" id="box4">box4</div>
+    </div>
+</body>
+</html>
